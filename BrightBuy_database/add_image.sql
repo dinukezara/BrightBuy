@@ -1,0 +1,55 @@
+CREATE TEMPORARY TABLE product_images (
+  SKU VARCHAR(50),
+  ImageURL VARCHAR(255)
+);
+
+INSERT INTO product_images (SKU, ImageURL) VALUES
+('MOB001', 'images/products/MOB001.jpg'),
+('MOB002', 'images/products/MOB002.jpeg'),
+('MOB003', 'images/products/MOB003.jpeg'),
+('LAP001', 'images/products/LAP001.jpeg'),
+('LAP002', 'images/products/LAP002.jpg'),
+('LAP003', 'images/products/LAP003.jpeg'),
+('LAP004', 'images/products/LAP004.jpeg'),
+('LAP005', 'images/products/LAP005.jpg'),
+('LAP006', 'images/products/LAP006.jpg'),
+('WEA001', 'images/products/WEA001.jpeg'),
+('WEA002', 'images/products/WEA002.jpg'),
+('WEA003', 'images/products/WEA003.jpeg'),
+('TAB001', 'images/products/TAB001.jpeg'),
+('TAB002', 'images/products/TAB002.jpeg'),
+('TAB003', 'images/products/TAB003.jpeg'),
+('TAB004', 'images/products/TAB004.jpeg'),
+('AUD001', 'images/products/AUD001.jpeg'),
+('AUD002', 'images/products/AUD002.jpeg'),
+('AUD003', 'images/products/AUD003.jpeg'),
+('AUD004', 'images/products/AUD004.jpg'),
+('AUD005', 'images/products/AUD005.jpeg'),
+('AUD006', 'images/products/AUD006.jpeg'),
+('AUD007', 'images/products/AUD007.jpeg'),
+('CAM001', 'images/products/CAM001.jpeg'),
+('CAM002', 'images/products/CAM002.jpeg'),
+('CAM003', 'images/products/CAM003.jpeg'),
+('CAM004', 'images/products/CAM004.jpeg'),
+('TV001', 'images/products/TV001.jpeg'),
+('TV002', 'images/products/TV002.jpeg'),
+('TV003', 'images/products/TV003.jpeg'),
+('TV004', 'images/products/TV004.jpeg'),
+('GAM001', 'images/products/GAM001.jpg'),
+('GAM002', 'images/products/GAM002.jpeg'),
+('GAM003', 'images/products/GAM003.jpeg'),
+('GAM004', 'images/products/GAM004.png'),
+('ACC001', 'images/products/ACC001.jpeg'),
+('ACC002', 'images/products/ACC002.jpeg'),
+('ACC003', 'images/products/ACC003.jpeg'),
+('ACC004', 'images/products/ACC004.jpeg'),
+('ACC005', 'images/products/ACC005.jpeg'),
+('SMH001', 'images/products/SMH001.jpeg'),
+('SMH002', 'images/products/SMH002.png'),
+('SMH003', 'images/products/SMH003.jpeg'),
+('SMH004', 'images/products/SMH004.jpg'),
+('SMH005', 'images/products/SMH005.jpeg');
+
+UPDATE product p
+JOIN product_images pi ON p.SKU = pi.SKU
+SET p.ImageURL = pi.ImageURL;

@@ -1,0 +1,43 @@
+guys shall we use this format for git commit msgs
+so the workflow is cleaner
+
+*[AREA] type: short summary*
+
+*Areas:*
+
+[BE] → Backend
+[DB] → Database
+[FE] → Frontend
+
+*Types (pick one):*
+
+feat → new feature
+fix → bug fix
+chore → maintenance / refactor / formatting
+test → testing related changes
+docs → documentation updates
+
+*Examples*
+Backend (BE)
+
+[BE] feat: add API endpoint for product search
+[BE] fix: resolve null reference in order service
+[BE] chore: refactor auth middleware
+
+Database (DB)
+
+[DB] feat: create tables for orders and customers
+[DB] fix: adjust foreign key constraints
+[DB] chore: update seed data for products
+
+Frontend (FE)
+
+[FE] feat: add product listing page
+[FE] fix: correct CSS grid alignment in cart view
+[FE] chore: clean up unused components
+
+*Extra Rule (Optional but Powerful)*
+If the commit affects multiple areas, use multi-tags:
+
+[BE][DB] feat: implement stock update trigger on purchase
+[FE][BE] fix: connect checkout UI with API
